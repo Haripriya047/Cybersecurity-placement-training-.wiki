@@ -1,8 +1,10 @@
-Password Cracking:-
-![1000078246](https://github.com/user-attachments/assets/0e05f6a3-fb28-4958-9b10-605a918aeacd)
-![1000078282](https://github.com/user-attachments/assets/00af2077-ff2d-4e7d-8b67-724bac8ce52f)
-![1000078284](https://github.com/user-attachments/assets/39d1dadb-d7c4-444f-badf-697c8930367b)
-![1000078286](https://github.com/user-attachments/assets/bf21d7ec-935b-4d1e-8def-0740f7b94929)
+DHCP:-
+![1000078289](https://github.com/user-attachments/assets/a89d20af-f0aa-4101-8ee3-974d167ca880)
+![1000078291](https://github.com/user-attachments/assets/0f2d9475-afe8-470b-a2dd-728b7f35f645)
+![1000078295](https://github.com/user-attachments/assets/7bf94767-0f71-439b-9868-b8ed32809bd0)
+![1000078293](https://github.com/user-attachments/assets/aa009768-fa7c-4ae7-8647-2512bab7ae99)
 
 
- Step 1 : open linux change into root user. then use the command " apt install crunch" to install crunch. Step 2 : after installation give the command " crunch - h ".next give the command " crunch 7 7 1234567890 -t esth@@@ -o wordlist-output.txt. Step 3 : next use ls command to list it. Then open the file open wordlist.txt.(it will show the combination of password) Step 4 : command " crunch 3 4 abc " it will give the 3 4 combination of password.
+Step 1 : open cisco packet select three pc,three laptop,one switch,one server connect with cable.
+Step 2 : Touch the server go to desktop give the ip " 10.10.10.1"then touch the services and touch the DHCP give the default gateway " 10.10.10.1".
+Step 3 : Then go to the all pc and laptop select the desktop change the static into DHCP
