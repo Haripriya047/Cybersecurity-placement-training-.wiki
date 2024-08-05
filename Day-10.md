@@ -1,16 +1,17 @@
 MYSQL:-
-![1000079848](https://github.com/user-attachments/assets/7039fc29-49ea-4646-ab5d-2a537e269331)
-![1000079850](https://github.com/user-attachments/assets/460a28de-c14f-4709-9ee9-0d48970f86fb)
-![1000079852](https://github.com/user-attachments/assets/42dd128f-963b-4c4e-b554-7afcfd05f6e9)
-![1000079854](https://github.com/user-attachments/assets/cf726aae-2b91-4272-8692-6106ce0f5017)
-![1000079856](https://github.com/user-attachments/assets/85facbc6-b6b0-4daa-89e8-1b9aa89d6b5d)
-![1000079858](https://github.com/user-attachments/assets/f7873cfc-3222-44dc-a794-de2f96533114)
-![1000079860](https://github.com/user-attachments/assets/a99a3ed9-9a3f-4cf8-8475-3ee3003ae639)
-![1000079862](https://github.com/user-attachments/assets/5c906f57-7eb0-46ec-9918-2eeb858c1a17)
-![1000079864](https://github.com/user-attachments/assets/01264216-65f2-486a-b4d1-299620e2ddd8)
-![1000079866](https://github.com/user-attachments/assets/80607df7-9fef-4e31-9fcb-de0f9e08525a)
-![1000079868](https://github.com/user-attachments/assets/bd655863-6c91-43da-aefd-d0ea94baff2c)
-![1000079872](https://github.com/user-attachments/assets/09642ab2-5035-4012-86f3-9f0db02361c3)
+![1000079868](https://github.com/user-attachments/assets/82362572-c163-49ff-ad09-afce2387381c)
+![1000079866](https://github.com/user-attachments/assets/fcc39aa2-38a5-4f47-aed0-e6c439dfef6d)
+![1000079862](https://github.com/user-attachments/assets/c96bc2f0-c884-4f9d-b57d-be7936bcbd9e)
+![1000079860](https://github.com/user-attachments/assets/eefd9be4-cf4b-475a-8142-aaaca4e5c9d6)
+![1000079858](https://github.com/user-attachments/assets/fec6ddab-da37-4af7-986c-082d52bcaa43)
+![1000079856](https://github.com/user-attachments/assets/1519661f-87d0-46be-9f43-f3b0a0ddb44e)
+![1000079872](https://github.com/user-attachments/assets/498854aa-5d42-4bac-96f6-b7ba3006fd24)
+![1000079854](https://github.com/user-attachments/assets/8762795a-ff79-4c09-b402-defda5c8f7c3)
+![1000079852](https://github.com/user-attachments/assets/f02f122e-5782-4aab-8be2-9bfe483fc8c8)
+![1000079850](https://github.com/user-attachments/assets/2945d17c-43b6-47f1-8f22-ecb8f28fc4c8)
+![1000079848](https://github.com/user-attachments/assets/8f842adc-ba8b-471b-8853-f5d523664c13)
+
+
 
 
 
